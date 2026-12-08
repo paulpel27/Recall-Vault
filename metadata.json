@@ -1,0 +1,8 @@
+{
+  "name": "Recall Vault",
+  "description": "Local-first semantic second brain PWA with in-browser vector embeddings and IndexedDB storage. Search everything you read and watch completely offline with no API keys or subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

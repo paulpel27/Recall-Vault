@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Recall Vault</title>
+    <meta name="description" content="Privacy Policy for Recall Vault by Peltagsoftware." />
+    <meta name="theme-color" content="#E6EBF2" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #E6EBF2;
+        --ink: #162032;
+        --muted: #4D5B74;
+        --accent: #2563EB;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+        padding: 32px 16px 64px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--bg);
+        border-radius: 24px;
+        padding: 36px 32px;
+        box-shadow: -7px -7px 16px rgba(255,255,255,0.9), 7px 7px 16px rgba(163,177,198,0.6);
+        border: 1px solid rgba(255,255,255,0.55);
+      }
+      h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+      h2 { margin: 28px 0 8px; font-size: 18px; }
+      p, li { color: var(--muted); font-size: 15px; }
+      a { color: var(--accent); text-decoration: none; font-weight: 500; }
+      a:hover { text-decoration: underline; }
+      .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+      .back { display: inline-block; margin-bottom: 20px; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./">← Back to Recall Vault</a>
+      <h1>Privacy Policy — Recall Vault</h1>
+      <p class="meta">Effective Date: December 4, 2026 · Developer: Peltagsoftware (The Netherlands)</p>
+
+      <h2>1. Local-First Architecture &amp; Zero Data Collection</h2>
+      <p>
+        Recall Vault is designed as a 100% local-first Progressive Web App. All documents you upload or paste
+        (PDF, DOCX, TXT, Markdown, articles, notes, and URLs), along with their generated 384-dimensional vector
+        embeddings and preferences, are stored exclusively on your own device inside your browser’s local
+        IndexedDB database and Cache Storage.
+      </p>
+      <p>
+        Peltagsoftware does <strong>not</strong> operate any cloud backend for Recall Vault and does
+        <strong>not</strong> collect, transmit, store, sell, or share your personal data, documents, search
+        queries, reading history, or analytics.
+      </p>
+
+      <h2>2. Optional Network Requests Initiated by the User</h2>
+      <ul>
+        <li>
+          <strong>Offline Neural Model Download (Optional):</strong> If you choose to enable an optional
+          in-browser Transformers.js embedding model
+          (<code>Xenova/paraphrase-multilingual-MiniLM-L12-v2</code> for 50+ languages or
+          <code>Xenova/all-MiniLM-L6-v2</code> for compact English), your browser downloads the public
+          model weights directly from Hugging Face and caches them locally on your device for offline use.
+          Your documents are never sent to Hugging Face or any external AI API.
+        </li>
+        <li>
+          <strong>YouTube Metadata Lookup (Optional):</strong> If you paste a YouTube URL and click
+          <em>Fetch Details</em> while online, the app requests public video title and channel metadata via
+          <code>noembed.com</code>.
+        </li>
+      </ul>
+
+      <h2>3. Data Control, Export &amp; Deletion</h2>
+      <p>
+        You have complete control over your data at all times. You may export a portable JSON backup of your
+        local database, delete individual documents, clear cached model weights, or wipe the entire local
+        IndexedDB database directly from the <strong>Storage</strong> view in the app, or by clearing site data
+        in your browser or device settings.
+      </p>
+
+      <h2>4. Disclaimer &amp; No Liability</h2>
+      <p>
+        This software is provided “as is”, without warranty of any kind. No liability is accepted for any damage
+        or data loss arising from the use of this software.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        Recall Vault is created by <strong>Peltagsoftware</strong> in the Netherlands.<br />
+        Email: <a href="mailto:peltagsoftware@gmail.com">peltagsoftware@gmail.com</a><br />
+        Other projects: <a href="https://info.pelsoft.org" target="_blank" rel="noopener noreferrer">info.pelsoft.org</a>
+      </p>
+    </main>
+  </body>
+</html>
